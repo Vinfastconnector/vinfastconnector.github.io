@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duongdinhtuan.github.io/vinfast-connector/sitemap.xml
